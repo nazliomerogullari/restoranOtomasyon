@@ -1,0 +1,15 @@
+C:\Users\nazlı\Desktop\veritabanıyemek\RestoranSistemi\bin\Debug\RestoranSistemi.exe.config
+C:\Users\nazlı\Desktop\veritabanıyemek\RestoranSistemi\bin\Debug\RestoranSistemi.exe
+C:\Users\nazlı\Desktop\veritabanıyemek\RestoranSistemi\bin\Debug\RestoranSistemi.pdb
+C:\Users\nazlı\Desktop\veritabanıyemek\RestoranSistemi\obj\Debug\RestoranSistemi.csproj.AssemblyReference.cache
+C:\Users\nazlı\Desktop\veritabanıyemek\RestoranSistemi\obj\Debug\RestoranSistemi.Form1.resources
+C:\Users\nazlı\Desktop\veritabanıyemek\RestoranSistemi\obj\Debug\RestoranSistemi.Properties.Resources.resources
+C:\Users\nazlı\Desktop\veritabanıyemek\RestoranSistemi\obj\Debug\RestoranSistemi.csproj.GenerateResource.cache
+C:\Users\nazlı\Desktop\veritabanıyemek\RestoranSistemi\obj\Debug\RestoranSistemi.csproj.CoreCompileInputs.cache
+C:\Users\nazlı\Desktop\veritabanıyemek\RestoranSistemi\obj\Debug\RestoranSistemi.exe
+C:\Users\nazlı\Desktop\veritabanıyemek\RestoranSistemi\obj\Debug\RestoranSistemi.pdb
+C:\Users\nazlı\Desktop\veritabanıyemek\RestoranSistemi\obj\Debug\RestoranSistemi.exe.config
+C:\Users\nazlı\Desktop\veritabanıyemek\RestoranSistemi\obj\Debug\RestoranSistemi.FormKategoriler.resources
+C:\Users\nazlı\Desktop\veritabanıyemek\RestoranSistemi\obj\Debug\RestoranSistemi.FormUrunler.resources
+C:\Users\nazlı\Desktop\veritabanıyemek\RestoranSistemi\obj\Debug\RestoranSistemi.FormMasalar.resources
+C:\Users\nazlı\Desktop\veritabanıyemek\RestoranSistemi\obj\Debug\RestoranSistemi.FormSiparis.resources

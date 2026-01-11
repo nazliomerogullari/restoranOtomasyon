@@ -1,0 +1,181 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nazl\u0131\\Desktop\\220710083\\RestoranSistemi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0C5FADC1-2E96-4F03-81D5-7DAA10ECB769}|RestoranSistemi.csproj|c:\\users\\nazl\u0131\\desktop\\220710083\\restoransistemi\\formsiparis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C5FADC1-2E96-4F03-81D5-7DAA10ECB769}|RestoranSistemi.csproj|solutionrelative:formsiparis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C5FADC1-2E96-4F03-81D5-7DAA10ECB769}|RestoranSistemi.csproj|C:\\Users\\nazl\u0131\\Desktop\\220710083\\RestoranSistemi\\formsiparis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0C5FADC1-2E96-4F03-81D5-7DAA10ECB769}|RestoranSistemi.csproj|solutionrelative:formsiparis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C5FADC1-2E96-4F03-81D5-7DAA10ECB769}|RestoranSistemi.csproj|C:\\Users\\nazl\u0131\\Desktop\\220710083\\RestoranSistemi\\formkategoriler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0C5FADC1-2E96-4F03-81D5-7DAA10ECB769}|RestoranSistemi.csproj|solutionrelative:formkategoriler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C5FADC1-2E96-4F03-81D5-7DAA10ECB769}|RestoranSistemi.csproj|C:\\Users\\nazl\u0131\\Desktop\\220710083\\RestoranSistemi\\formmasalar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0C5FADC1-2E96-4F03-81D5-7DAA10ECB769}|RestoranSistemi.csproj|solutionrelative:formmasalar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C5FADC1-2E96-4F03-81D5-7DAA10ECB769}|RestoranSistemi.csproj|C:\\Users\\nazl\u0131\\Desktop\\220710083\\RestoranSistemi\\formurunler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C5FADC1-2E96-4F03-81D5-7DAA10ECB769}|RestoranSistemi.csproj|solutionrelative:formurunler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C5FADC1-2E96-4F03-81D5-7DAA10ECB769}|RestoranSistemi.csproj|C:\\Users\\nazl\u0131\\Desktop\\220710083\\RestoranSistemi\\formurunler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0C5FADC1-2E96-4F03-81D5-7DAA10ECB769}|RestoranSistemi.csproj|solutionrelative:formurunler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C5FADC1-2E96-4F03-81D5-7DAA10ECB769}|RestoranSistemi.csproj|C:\\Users\\nazl\u0131\\Desktop\\220710083\\RestoranSistemi\\formkategoriler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C5FADC1-2E96-4F03-81D5-7DAA10ECB769}|RestoranSistemi.csproj|solutionrelative:formkategoriler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C5FADC1-2E96-4F03-81D5-7DAA10ECB769}|RestoranSistemi.csproj|C:\\Users\\nazl\u0131\\Desktop\\220710083\\RestoranSistemi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0C5FADC1-2E96-4F03-81D5-7DAA10ECB769}|RestoranSistemi.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C5FADC1-2E96-4F03-81D5-7DAA10ECB769}|RestoranSistemi.csproj|C:\\Users\\nazl\u0131\\Desktop\\220710083\\RestoranSistemi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C5FADC1-2E96-4F03-81D5-7DAA10ECB769}|RestoranSistemi.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C5FADC1-2E96-4F03-81D5-7DAA10ECB769}|RestoranSistemi.csproj|C:\\Users\\nazl\u0131\\Desktop\\220710083\\RestoranSistemi\\formmasalar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C5FADC1-2E96-4F03-81D5-7DAA10ECB769}|RestoranSistemi.csproj|solutionrelative:formmasalar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormUrunler.cs",
+              "DocumentMoniker": "C:\\Users\\nazl\u0131\\Desktop\\220710083\\RestoranSistemi\\FormUrunler.cs",
+              "RelativeDocumentMoniker": "FormUrunler.cs",
+              "ToolTip": "C:\\Users\\nazl\u0131\\Desktop\\220710083\\RestoranSistemi\\FormUrunler.cs",
+              "RelativeToolTip": "FormUrunler.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAYwHwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T15:05:45.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormKategoriler.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\nazl\u0131\\Desktop\\220710083\\RestoranSistemi\\FormKategoriler.cs",
+              "RelativeDocumentMoniker": "FormKategoriler.cs",
+              "ToolTip": "C:\\Users\\nazl\u0131\\Desktop\\veritaban\u0131yemek\\RestoranSistemi\\FormKategoriler.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\veritaban\u0131yemek\\RestoranSistemi\\FormKategoriler.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T12:29:32.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\nazl\u0131\\Desktop\\220710083\\RestoranSistemi\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\nazl\u0131\\Desktop\\veritaban\u0131yemek\\RestoranSistemi\\Form1.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\veritaban\u0131yemek\\RestoranSistemi\\Form1.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T19:54:34.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\nazl\u0131\\Desktop\\220710083\\RestoranSistemi\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\nazl\u0131\\Desktop\\220710083\\RestoranSistemi\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAWwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T20:14:55.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormMasalar.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\nazl\u0131\\Desktop\\220710083\\RestoranSistemi\\FormMasalar.cs",
+              "RelativeDocumentMoniker": "FormMasalar.cs",
+              "ToolTip": "C:\\Users\\nazl\u0131\\Desktop\\veritaban\u0131yemek\\RestoranSistemi\\FormMasalar.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\veritaban\u0131yemek\\RestoranSistemi\\FormMasalar.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T16:56:46.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormSiparis.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\nazl\u0131\\Desktop\\220710083\\RestoranSistemi\\FormSiparis.cs",
+              "RelativeDocumentMoniker": "FormSiparis.cs",
+              "ToolTip": "C:\\Users\\nazl\u0131\\Desktop\\220710083\\RestoranSistemi\\FormSiparis.cs [Tasar\u0131m]",
+              "RelativeToolTip": "FormSiparis.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T17:17:03.099Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormSiparis.cs",
+              "DocumentMoniker": "C:\\Users\\nazl\u0131\\Desktop\\220710083\\RestoranSistemi\\FormSiparis.cs",
+              "RelativeDocumentMoniker": "FormSiparis.cs",
+              "ToolTip": "C:\\Users\\nazl\u0131\\Desktop\\220710083\\RestoranSistemi\\FormSiparis.cs",
+              "RelativeToolTip": "FormSiparis.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T17:22:43.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormKategoriler.cs",
+              "DocumentMoniker": "C:\\Users\\nazl\u0131\\Desktop\\220710083\\RestoranSistemi\\FormKategoriler.cs",
+              "RelativeDocumentMoniker": "FormKategoriler.cs",
+              "ToolTip": "C:\\Users\\nazl\u0131\\Desktop\\220710083\\RestoranSistemi\\FormKategoriler.cs",
+              "RelativeToolTip": "FormKategoriler.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAMwFwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T12:50:02.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormUrunler.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\nazl\u0131\\Desktop\\220710083\\RestoranSistemi\\FormUrunler.cs",
+              "RelativeDocumentMoniker": "FormUrunler.cs",
+              "ToolTip": "C:\\Users\\nazl\u0131\\Desktop\\veritaban\u0131yemek\\RestoranSistemi\\FormUrunler.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\veritaban\u0131yemek\\RestoranSistemi\\FormUrunler.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T14:54:41.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FormMasalar.cs",
+              "DocumentMoniker": "C:\\Users\\nazl\u0131\\Desktop\\220710083\\RestoranSistemi\\FormMasalar.cs",
+              "RelativeDocumentMoniker": "FormMasalar.cs",
+              "ToolTip": "C:\\Users\\nazl\u0131\\Desktop\\220710083\\RestoranSistemi\\FormMasalar.cs",
+              "RelativeToolTip": "FormMasalar.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAowDIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T17:28:10.692Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
